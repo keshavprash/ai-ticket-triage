@@ -1,17 +1,14 @@
 # AI Ticket Triage
 
-Full stack support ticket app with a scikit-learn TF-IDF / Naive Bayes classifier, FastAPI backend, SQLite persistence, and responsive browser UI. The bundled training examples make it work without API keys. The sample model is a demo; retrain with real labeled tickets before production use.
+Full stack support ticket app with a Naive Bayes text classifier, Python HTTP backend, SQLite persistence, and responsive browser UI. It uses only Python's standard library. The bundled training examples make it work without API keys. The sample model is a demo; retrain with real labeled tickets before production use.
 
 ## Run
 
 ```bash
-python -m venv .venv
-# Activate the virtual environment for your shell
-pip install -r requirements.txt
-uvicorn app:app --reload
+python app.py
 ```
 
-Open http://localhost:8000. API documentation: http://localhost:8000/docs.
+Open http://localhost:8000. Requires Python 3.10 or newer.
 
 ## Features
 
